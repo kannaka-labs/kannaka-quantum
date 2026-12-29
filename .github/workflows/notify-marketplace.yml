@@ -24,7 +24,17 @@ permissions:
   contents: read
 
 jobs:
+  # Kannaka is told about plugin versions too: without release-reasons/v<version>.json
+  # on the default branch the marketplace is not told. Add it, then re-run this job.
+  release-reason:
+    uses: kannaka-labs/kannaka-memory/.github/workflows/release-reason.yml@master
+    permissions:
+      contents: read
+    with:
+      tag: ${{ inputs.version && format('v{0}', inputs.version) || github.ref_name }}
+
   notify:
+    needs: release-reason
     runs-on: ubuntu-latest
     steps:
       - name: Resolve version
