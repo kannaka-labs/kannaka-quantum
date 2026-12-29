@@ -1,0 +1,15 @@
+{
+  "tag": "v0.2.10",
+  "kind": "ordinary",
+  "sorted_by": "an AI assistant (Claude Code)",
+  "level": "low",
+  "why": "Reason not recorded: nothing written at the time says why it mattered to you. What the records say: the project's package went to the Python index PyPI on 2026-11-13, its first upload there, so people could get 0.2.10 that way. The message to the plugin marketplace failed that day (HTTP 403). On the main branch the code was there too, but the plugin still called itself 0.2.3, so it did not go out as a plugin version 0.2.10.",
+  "links": [
+    "https://github.com/kannaka-labs/kannaka-quantum/pull/46",
+    "https://github.com/kannaka-labs/kannaka-quantum/commit/9fb42623b37874be64f99353c8c861f3a10f6191"
+  ],
+  "written_by": "an AI assistant (Claude Code)",
+  "written_on": "2026-12-29",
+  "written_after_release": true,
+  "sha256": "94225fafc27557a1e0b7720eb870a70d1e640a8c090e537c063ab67169810082"
+}

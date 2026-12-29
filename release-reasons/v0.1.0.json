@@ -1,0 +1,14 @@
+{
+  "tag": "v0.1.0",
+  "kind": "ordinary",
+  "sorted_by": "an AI assistant (Claude Code)",
+  "level": "low",
+  "why": "Reason not recorded: nothing written at the time says why it mattered to you. What the change says: the quantum project became installable as a plugin, with a skill and its tools; the same skill was published to ClawHub.",
+  "links": [
+    "https://github.com/kannaka-labs/kannaka-quantum/commit/aeec79e3e024c67d9ece3120ef4d86bb3602de35"
+  ],
+  "written_by": "an AI assistant (Claude Code)",
+  "written_on": "2026-12-29",
+  "written_after_release": true,
+  "sha256": "7f23b680ece1e99d6845d804b236d81455b8c03ed265f46086cbdca08758f8a3"
+}

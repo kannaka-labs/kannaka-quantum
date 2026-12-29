@@ -1,0 +1,15 @@
+{
+  "tag": "v0.2.3",
+  "kind": "ordinary",
+  "sorted_by": "an AI assistant (Claude Code)",
+  "level": "low",
+  "why": "Reason not recorded: nothing written at the time says why it mattered to you. What the change says: the plugin still described only the quantum tools of 0.1.0, so its text was brought up to date with the qBraid Lab tools and their separate limit on spending.",
+  "links": [
+    "https://github.com/kannaka-labs/kannaka-quantum/pull/10",
+    "https://github.com/kannaka-labs/kannaka-quantum/commit/c0bbf3411f058c203b095139ab34b7d9844f514b"
+  ],
+  "written_by": "an AI assistant (Claude Code)",
+  "written_on": "2026-12-29",
+  "written_after_release": true,
+  "sha256": "b8945c4864586a6f715e65e86483fa6e7bab5d898b383fa49899e6fbe62bd2ed"
+}
